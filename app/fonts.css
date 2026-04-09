@@ -1,0 +1,17 @@
+/* Clay Design System Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+/* Roobert is a commercial font. For local dev, use a similar geometric sans-serif fallback. */
+@font-face {
+  font-family: 'Roobert';
+  src: local('Roobert'), local('Arial');
+  font-display: swap;
+}
+
+body {
+  font-family: 'Roobert', Arial, sans-serif;
+}
+
+code, pre, .mono {
+  font-family: 'Space Mono', monospace;
+}
